@@ -1,0 +1,2 @@
+evaluation/nv-bench/zh_multi/prompt_wav.tar.gz filter=lfs diff=lfs merge=lfs -text
+evaluation/nv-bench/zh_single/prompt_wav.tar.gz filter=lfs diff=lfs merge=lfs -text
